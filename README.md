@@ -20,10 +20,6 @@
 
 <br />
 
-### Demo Screeshots
-
-![Arunjith Portfolio Desktop Demo](./readme-images/desktop.png "Desktop Demo")
-
 ### Prerequisites
 
 Before you begin, ensure you have met the following requirements:
@@ -37,13 +33,13 @@ To run **arunjith-portfolio** locally, run this command on your git bash:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/codewithsadee/jack-portfolio.git
+sudo git clone https://github.com/Arunjith-Pillai/own_pf.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/codewithsadee/jack-portfolio.git
+https://github.com/Arunjith-Pillai/own_pf.git
 ```
 
 ### Contact
